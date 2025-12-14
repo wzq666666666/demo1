@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.cl.dao.CheliangbaoyangDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.cl.entity.CheliangbaoyangEntity" id="cheliangbaoyangMap">
+        <result property="chepaihao" column="chepaihao"/>
+        <result property="qichebianhao" column="qichebianhao"/>
+        <result property="baoyangshijian" column="baoyangshijian"/>
+        <result property="baoyangxiangmu" column="baoyangxiangmu"/>
+    </resultMap>
+
+    <select id="selectListView"
+		resultType="com.cl.entity.view.CheliangbaoyangView" >
+
+		SELECT  cheliangbaoyang.* FROM cheliangbaoyang  cheliangbaoyang 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.cl.entity.view.CheliangbaoyangView" >
+		SELECT * FROM cheliangbaoyang  cheliangbaoyang <where>${ew.sqlSegment}</where>
+	</select>
+
+
+
+</mapper>
