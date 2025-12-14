@@ -1,0 +1,22 @@
+# General
+.DS_Store
+.idea
+.vscode
+*.log
+
+# Node.js (client_code, manage_code)
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.env.local
+.env.*.local
+
+# Java (server_code)
+target/
+*.class
+*.jar
+*.war
+*.ear
